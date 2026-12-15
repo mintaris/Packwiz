@@ -1541,10 +1541,6 @@ file = "config/iris-excluded.json"
 hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
-file = "config/iris.properties"
-hash = "fe334bedf72abaa88a7865d87ab9bc8d61d81d4949c89c4405d4f23c524d55df"
-
-[[files]]
 file = "config/itemborders.toml"
 hash = "530b8b818fb7efbe0ed8fbc8dbaaa0861c75853d99368bf07ed7a490a6cbf1d0"
 
@@ -1911,10 +1907,6 @@ hash = "5d852c25ca18cff5899b626be210576f24ed7fa1dc7f79a8231f7e476079481a"
 [[files]]
 file = "config/overflowingbars-client.toml"
 hash = "9037e801784c5d10420d23445e1086e8ac39480bce15eef4b73d9b519a373561"
-
-[[files]]
-file = "config/packetfixer.properties"
-hash = "1ae375a80cc7b61f81fefc6f6e2e9e621e15d4253471375ce8160e22af0d1e18"
 
 [[files]]
 file = "config/particle_core_config.toml"

@@ -1,2 +1,4 @@
 mods/reactivemusic-*.jar
 resourcepacks/OG Reactive*.zip
+config/iris.properties
+config/packetfixer.properties
