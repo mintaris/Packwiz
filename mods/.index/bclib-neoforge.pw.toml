@@ -1,0 +1,25 @@
+filename = 'bclib-21.0.30.jar'
+name = 'BCLib'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'BCLib-21.0.30 [1.21.1]'
+
+[download]
+hash = 'cfeeb3b7f073352df1cf32a071fad9b65a929395'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9750272
+project-id = 1422283
+
+[[x-prismlauncher-dependencies]]
+addonId = '1422284'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1422273'
+type = 'REQUIRED'

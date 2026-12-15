@@ -1,0 +1,36 @@
+filename = 'OverflowingBarsMandalaGUI.zip'
+name = "Overflowing Bars + Mandala's GUI Compat"
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [
+    '1.20.1',
+    '1.20.2-Snapshot',
+    '1.20.2',
+    '1.20.3-Snapshot',
+    '1.20.3',
+    '1.20.4',
+    '1.20.5-Snapshot',
+    '1.20.5',
+    '1.20.6',
+    '1.21-Snapshot',
+    '1.21',
+    '1.21.1-Snapshot',
+    '1.21.1',
+    '1.21.2-Snapshot',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4-Snapshot'
+]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'OverflowingBarsMandalaGUI.zip'
+
+[download]
+hash = 'bd1bd8cea47e7ba84b84c3d43aad3fe92f18ca0d'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 5954696
+project-id = 1151726

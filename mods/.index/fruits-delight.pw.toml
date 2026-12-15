@@ -1,0 +1,53 @@
+filename = 'fruitsdelight-1.2.14.jar'
+name = 'Fruits Delight'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'fruitsdelight-1.2.14.jar'
+
+[download]
+hash = '04a62e52e359542d6eaeed3b9229b708115e10d2'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8063744
+project-id = 943774
+
+[[x-prismlauncher-dependencies]]
+addonId = '353928'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '443570'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '398521'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '291874'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '328085'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '679270'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '220318'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '893541'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '513688'
+type = 'OPTIONAL'

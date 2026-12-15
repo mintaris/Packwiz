@@ -1,0 +1,18 @@
+filename = 'zetter-1.21.1-0.21.7.jar'
+name = 'Zetter — Painting Mod'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'zetter-1.21.1-0.21.7.jar'
+
+[download]
+hash = 'b74c997797d98326c7ec540095087ab66fd5307c'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8921263
+project-id = 465532

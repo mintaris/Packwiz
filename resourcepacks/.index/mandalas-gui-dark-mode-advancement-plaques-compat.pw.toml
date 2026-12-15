@@ -1,0 +1,42 @@
+filename = "Mandala's GUI - Dark mode Advancement Plaques Compat 1.0.zip"
+name = "Mandala's GUI - Dark mode Advancement Plaques Compat"
+side = 'client'
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [
+    '1.12.2',
+    '1.16.5',
+    '1.18.2',
+    '1.19',
+    '1.19.1',
+    '1.19.2',
+    '1.19.3',
+    '1.19.4',
+    '1.20',
+    '1.20.1',
+    '1.20.2',
+    '1.20.3',
+    '1.20.4',
+    '1.20.5',
+    '1.20.6',
+    '1.21',
+    '1.21.1',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4'
+]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.0'
+
+[download]
+hash = '4aed26f4bedcaa753b023111555cca0a73c7fbc7a12b1a3bef6053967ecbb51b98afaedfe6f0644384b4b8197451cea2a766bdc6e655584d92ec0feadf1a4b35'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ejaw3ppr/versions/7kK6EEHS/Mandala%27s GUI - Dark mode Advancement Plaques Compat 1.0.zip'
+
+[update.modrinth]
+mod-id = 'ejaw3ppr'
+version = '7kK6EEHS'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9NM0dXub'
+type = 'REQUIRED'

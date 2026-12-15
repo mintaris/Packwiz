@@ -1,0 +1,18 @@
+filename = 'netherite_horse_armor-neoforge-1.21.1-2.0a.jar'
+name = 'Simple Netherite Horse Armor'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'netherite_horse_armor-neoforge-1.21.1-2.0a.jar'
+
+[download]
+hash = '0bd2749b22887192fb096ff5e83f96f0180893a8'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7022285
+project-id = 677675

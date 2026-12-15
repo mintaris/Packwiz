@@ -1,0 +1,18 @@
+filename = 'particlerain-4.0.3-1.21.1-neoforge.jar'
+name = 'Particle Rain'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'v4.0.3 for 1.21.1-neoforge'
+
+[download]
+hash = 'd1b6bb30d56d29b6f850bfbd29d45fc5e3bcaf02'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9430176
+project-id = 421897

@@ -1,0 +1,25 @@
+filename = 'radiantgear-neoforge-4.2.3+1.21.1.jar'
+name = 'Radiant Gear NeoForged'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'radiantgear-neoforge-4.2.3+1.21.1.jar'
+
+[download]
+hash = '42ed2dd79ea09444ff272084a9074cd62c2b2910'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8242427
+project-id = 1574208
+
+[[x-prismlauncher-dependencies]]
+addonId = '910095'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '309927'
+type = 'REQUIRED'

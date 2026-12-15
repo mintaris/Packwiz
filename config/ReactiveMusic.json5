@@ -1,0 +1,17 @@
+{
+  "musicDelayLength2": "SHORT",
+  "musicSwitchSpeed2": "SHORT",
+  "debugModeEnabled": false,
+  "loadedUserSongpack": "Original Minecraft Music Songpack",
+  "blacklistedDimensions": [],
+  "savedHomePositions": {
+    "saved": {
+      "x": -576.380525762512,
+      "y": 77.5625,
+      "z": -429.7986091178128
+    }
+  },
+  "soundsMuteMusic": [],
+  "soundsMuteMusicIgnoreDistance": [],
+  "hasForcedInitialVolume": true
+}

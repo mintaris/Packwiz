@@ -1,0 +1,18 @@
+filename = 'horsecombatcontrols-1.21.0-1.0.5.jar'
+name = 'Horse Combat Controls'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1', '1.21.2', '1.21.3', '1.21.4' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.21.0-1.0.5'
+
+[download]
+hash = 'ef0ca3fe58e0be1944784f155e7eaa21502825ad'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6220018
+project-id = 476789

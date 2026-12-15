@@ -1,0 +1,74 @@
+#Whether to display the map in full-screen
+#The background is slightly less stylish, but more tiles are shown at once
+fullscreen = true
+#Whether to require an item to display the map
+requireItem = false
+#Whether to keep scale after closing the map
+keepZoom = false
+#Whether to keep offset after closing the map
+keepOffset = false
+#How to depict player death locations.
+#Allowed Values: CAUSE, GRAVE, ITEMS, DIED, EUPHEMISMS
+graveStyle = "EUPHEMISMS"
+#The maximum number of chunks to represent as a tile, as a power of 2
+#Effectively the 'minimum zoom'
+#0: 1x1 chunk = 1 tile | 6: 64x64 chunks = 1 tile
+# Default: 5
+# Range: 0 ~ 6
+maxTileChunks = 5
+#The maximum size to render a tile at, as a power of 2 multiplier
+#Effectively the 'maximum zoom'
+#0: 1 tile = 16x16 | 3: 1 tile = 128x128
+# Default: 1
+# Range: 0 ~ 3
+maxTilePixels = 1
+#The effective GUI scale for tiles and markers - independent of the overall GUI scale.
+#0 will match your GUI scale - pixels will be the same size as the background & buttons
+#-1 will use half your GUI scale, rounding up.
+#-2 will use half your GUI scale, rounding down.
+# Default: 0
+# Range: -2 ~ 10
+mapScale = 0
+#The maximum number of chunks to load onto the map per tick after entering a world
+# Default: 100
+# Range: > 1
+chunkTickLimit = 100
+#How to handle biomes that aren't in any Minecraft or NeoForge (c:) biome tag
+#Allowed Values: TEST, MISSING, PLAINS, CRASH
+fallbackFailHandling = "MISSING"
+#How to display areas that aren't explored yet
+#Allowed Values: CLOUDS, EMPTY
+emptyHandling = "EMPTY"
+#Whether tiles next to unexplored areas fade out towards them, instead of ending in a hard edge (antique-atlas#87)
+fadeEdges = false
+#Whether structure marker icons can be picked for your own markers.
+#AUTO: only on servers without Surveyor, where structures aren't discovered for you.
+#Allowed Values: AUTO, ON, OFF
+pickStructureMarkers = "AUTO"
+#Whether to show each structure marker, as "structure=true|false". Unlisted structures are shown.
+#Structures found in loaded resource packs are added here automatically.
+structureMarkers = ["minecraft:type/end_city=false", "minecraft:start/village_taiga=true", "minecraft:start/village_plains=true", "minecraft:type/ocean_monument=true", "minecraft:start/village_snowy=true", "minecraft:start/bastion_remnant=true", "minecraft:tag/village=true", "minecraft:start/village_savanna=true", "minecraft:start/village_desert=true", "minecraft:type/woodland_mansion=true"]
+#Whether to show a small map in a corner of the screen (antique-atlas#254).
+#Hidden while a screen, F1 or F3 is open; with requireItem, only while you carry an atlas.
+minimap = false
+#The screen corner of the minimap
+#Allowed Values: TOP_LEFT, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT
+minimapCorner = "TOP_LEFT"
+#The side of the minimap, in GUI pixels (one block per pixel at one chunk per tile)
+# Default: 96
+# Range: 48 ~ 256
+minimapSize = 96
+#Chunks per tile on the minimap: 1, 2 or 4 (3 counts as 2)
+# Default: 1
+# Range: 1 ~ 4
+minimapTileChunks = 1
+#Whether the minimap shows markers
+minimapMarkers = true
+#Logs what Antique Atlas does to latest.log, prefixed [Antique Atlas/debug]: rebuilds, resource reloads, tiles, markers, exports, the minimap and the handheld zoom.
+#Busy activity is summed up every 100 ticks. Also on with the JVM argument -Dantique_atlas.debug=true.
+debug = false
+
+[dimensions]
+	#Cycle order and coordinate scales of each dimension, as "dimension=scale".
+	#If not 0, the relative position of the player will be shown.
+	scales = ["minecraft:overworld=8", "minecraft:the_nether=1", "minecraft:the_end=0"]

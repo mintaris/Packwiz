@@ -1,0 +1,18 @@
+filename = "Kaffee's_Dual_Ride-neoforge-mc1.20.6-1.21.1-1.2.0.jar"
+name = "Kaffee's Dual Ride"
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.20.6', '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = "Kaffee's Dual Ride 1.2.0 for NeoForge 1.20.6-1.21.1"
+
+[download]
+hash = '5e033d4068d733bf9a6ad139cb8b565a9c971ec4'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9221825
+project-id = 683156

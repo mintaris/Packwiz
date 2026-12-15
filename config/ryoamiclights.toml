@@ -1,0 +1,1394 @@
+[light_sources]
+	water_sensitive_check = true
+	self = true
+	block_entities = true
+	entities = true
+
+			[light_sources.settings.entities.tide]
+				slimy_salmon = true
+				devils_hole_pupfish = true
+				white_crappie = true
+				marstilus = true
+				loot_crate = true
+				blossom_bass = true
+				mackerel = true
+				catfish = true
+				anglerfish = true
+				angelfish = true
+				warped_guppy = true
+				dripstone_darter = true
+				aquathorn = true
+				deep_blue = true
+				inferno_guppy = true
+				pike = true
+				guppy = true
+				ash_perch = true
+				carp = true
+				frostbite_flounder = true
+				alpha_fish = true
+				mantyvern = true
+				bedrock_bug = true
+				vengeance = true
+				dutchman_sock = true
+				endergazer = true
+				blue_neonfish = true
+				soulscale = true
+				mooneye = true
+				obsidian_pike = true
+				spore_stalker = true
+				amber_rockfish = true
+				star_arrow = true
+				ender_glider = true
+				largemouth_bass = true
+				coelacanth = true
+				mahi_mahi = true
+				gilded_minnow = true
+				arapaima = true
+				sturgeon = true
+				pale_clubfish = true
+				enderfin = true
+				magma_mackerel = true
+				cave_eel = true
+				brook_trout = true
+				sand_tiger_shark = true
+				anchovy = true
+				great_white_shark = true
+				voidseeker = true
+				sailfish = true
+				dragon_fish = true
+				witherfin = true
+				ocean_perch = true
+				glowfish = true
+				cave_crawler = true
+				bluegill = true
+				crimson_fangjaw = true
+				shadow_shark = true
+				bedrock_tetra = true
+				iron_tetra = true
+				deep_grouper = true
+				sun_emblem = true
+				shadow_snapper = true
+				elytrout = true
+				chasm_eel = true
+				sleepy_carp = true
+				pentapus = true
+				walleye = true
+				windbass = true
+				bull_shark = true
+				yellow_perch = true
+				blazing_swordfish = true
+				swordfish = true
+				fishing_bobber_accessor = true
+				lapis_lanternfish = true
+				red_40 = true
+				red_snapper = true
+				luminescent_jellyfish = true
+				neptune_koi = true
+				violet_carp = true
+				crystal_shrimp = true
+				volcano_tuna = true
+				smallmouth_bass = true
+				echo_snapper = true
+				nephrosilu = true
+				black_crappie = true
+				shooting_starfish = true
+				tuna = true
+				snatcher_squid = true
+				crystalline_carp = true
+				saturn_cuttlefish = true
+				midas_fish = true
+				rainbow_trout = true
+				snook = true
+				chorus_cod = true
+				judgment_fish = true
+				ember_koi = true
+				darkness_eater = true
+				flounder = true
+				fishing_bobber = true
+				manta_ray = true
+				abyss_angler = true
+				uranias_pisces = true
+				pluto_snail = true
+				mirage_catfish = true
+				incandescent_larva = true
+
+			[light_sources.settings.entities.fallingtrees]
+				tree = true
+
+			[light_sources.settings.entities.easy_npc]
+				vindicator = true
+				orc = true
+				chicken = true
+				humanoid_slim = true
+				humanoid = true
+				villager = true
+				witch = true
+				doppler = true
+				fairy = true
+
+			[light_sources.settings.entities.mowziesmobs]
+				umvuthana_raptor = true
+				umvuthana_crane = true
+				frozen_controller = true
+				elokosa_howler = true
+				poison_ball = true
+				baby_foliaath = true
+				ferrous_wroughtnaut = true
+				umvuthi = true
+				dart = true
+				sunstrike = true
+				axe_attack = true
+				ice_ball = true
+				foliaath = true
+				boulder_platform = true
+				fissure = true
+				ice_breath = true
+				rock_sling = true
+				elokosa_follower_howler = true
+				umvuthana_follower_player = true
+				super_nova = true
+				boulder_projectile = true
+				block_swapper = true
+				umvuthana_follower_raptor = true
+				umvuthana = true
+				pillar_piece = true
+				frostmaw = true
+				earth_spike = true
+				lantern = true
+				pillar_sculptor = true
+				camera_shake = true
+				block_swapper_tunneling = true
+				falling_block = true
+				fissure_piece = true
+				sculptor = true
+				pillar = true
+				boulder_platform_crumbling = true
+				solar_beam = true
+				bluff = true
+				grottol = true
+				umvuthana_crane_player = true
+				naga = true
+
+			[light_sources.settings.entities.alexsmobs]
+				devils_hole_pupfish = true
+				kangaroo = true
+				skelewag = true
+				blue_jay = true
+				bone_serpent_part = true
+				catfish = true
+				tasmanian_devil = true
+				fart = true
+				cosmic_cod = true
+				centipede_tail = true
+				rhinoceros = true
+				comb_jelly = true
+				mungus = true
+				vine_lasso = true
+				jerboa = true
+				skunk = true
+				dropbear = true
+				bunfungus = true
+				rattlesnake = true
+				blobfish = true
+				mimicube = true
+				snow_leopard = true
+				moose = true
+				tiger = true
+				rocky_roller = true
+				rain_frog = true
+				cosmaw = true
+				mosquito_spit = true
+				stradpole = true
+				spectre = true
+				hemolymph = true
+				anaconda = true
+				hammerhead_shark = true
+				sunbird = true
+				triops = true
+				gazelle = true
+				sea_bear = true
+				tarantula_hawk = true
+				void_worm_part = true
+				void_worm_shot = true
+				enderiophage = true
+				void_portal = true
+				terrapin = true
+				platypus = true
+				murmur = true
+				void_worm = true
+				centipede_body = true
+				bald_eagle = true
+				froststalker = true
+				fly = true
+				toucan = true
+				cachalot_whale = true
+				skreecher = true
+				tossed_item = true
+				bison = true
+				pollen_ball = true
+				mudskipper = true
+				mud_ball = true
+				murmur_head = true
+				gelada_monkey = true
+				cachalot_echo = true
+				laviathan = true
+				anteater = true
+				enderiophage_rocket = true
+				endergrade = true
+				roadrunner = true
+				cockroach_egg = true
+				leafcutter_ant = true
+				shoebill = true
+				lobster = true
+				grizzly_bear = true
+				squid_grapple = true
+				potoo = true
+				farseer = true
+				centipede_head = true
+				flutter = true
+				orca = true
+				tendon_segment = true
+				ice_shard = true
+				maned_wolf = true
+				crow = true
+				banana_slug = true
+				elephant = true
+				crocodile = true
+				crimson_mosquito = true
+				sand_shot = true
+				seal = true
+				straddler = true
+				emu = true
+				mimic_octopus = true
+				soul_vulture = true
+				warped_mosco = true
+				guster = true
+				caiman = true
+				tusklin = true
+				underminer = true
+				anaconda_part = true
+				emu_egg = true
+				gorilla = true
+				flying_fish = true
+				capuchin_monkey = true
+				cockroach = true
+				komodo_dragon = true
+				bone_serpent = true
+				seagull = true
+				mantis_shrimp = true
+				raccoon = true
+				alligator_snapping_turtle = true
+				giant_squid = true
+				hummingbird = true
+				straddleboard = true
+				warped_toad = true
+				frilled_shark = true
+				shark_tooth_arrow = true
+				gust = true
+				sugar_glider = true
+
+			[light_sources.settings.entities.connectiblechains]
+				chain_knot = true
+
+			[light_sources.settings.entities.amendments]
+				medium_dragon_fireball = true
+				falling_lantern = true
+				medium_fireball = true
+
+			[light_sources.settings.entities.villagerretaliation]
+				villager_fishing_hook = true
+
+			[light_sources.settings.entities.galosphere]
+				sparkle = true
+				spectator_vision = true
+				glow_flare = true
+				spectre_flare = true
+				spectre = true
+				pink_salt_pillar = true
+				mole = true
+				weapon_rack = true
+				palladium_bomb = true
+				rope_dart = true
+				berserker = true
+				preserved = true
+				specterpillar = true
+				pink_salt_shard = true
+
+			[light_sources.settings.entities.biomeswevegone]
+				oddion = true
+				man_o_war = true
+
+			[light_sources.settings.entities.cloudworks_api]
+				durable_block = true
+				persistent_durable_block = true
+
+			[light_sources.settings.entities.naturalist]
+				snail = true
+				rhino = true
+				catfish = true
+				boar = true
+				anglerfish = true
+				whale = true
+				duck = true
+				bird = true
+				bear = true
+				black_bear = true
+				firefly = true
+				rat = true
+				hippo = true
+				piranha = true
+				blobfish = true
+				mole = true
+				ray = true
+				tiger = true
+				lion = true
+				mammoth = true
+				hedgehog = true
+				giraffe = true
+				turkey = true
+				elephant = true
+				deer = true
+				dirt_trail = true
+				alligator = true
+				jellyfish = true
+				ostrich = true
+				snake = true
+				caterpillar = true
+				dragonfly = true
+				duck_egg = true
+				tortoise = true
+				capybara = true
+				butterfly = true
+				carried_food = true
+				starfish = true
+				lizard = true
+				zebra = true
+				jungle_scorpion = true
+				ant = true
+				komodo_dragon = true
+				giant_isopod = true
+				vulture = true
+				bass = true
+				desert_scorpion = true
+				great_white_shark = true
+				clam = true
+				lizard_tail = true
+				crab = true
+
+			[light_sources.settings.entities.upgrade_aquatic]
+				thrasher = true
+				lionfish = true
+				flare = true
+				great_thrasher = true
+				immortal_jellyfish = true
+				cassiopea_jellyfish = true
+				box_jellyfish = true
+				goose = true
+				sonar_wave = true
+				pike = true
+				nautilus = true
+				perch = true
+
+			[light_sources.settings.entities.immersive_weathering]
+				falling_propagule = true
+				falling_layer = true
+				falling_icicle = true
+
+			[light_sources.settings.entities.arts_and_crafts]
+				chest_boat = true
+				boat = true
+				floating_block = true
+
+			[light_sources.settings.entities.spider_overhaul]
+				taiga_spider = true
+				jungle_spider = true
+				birch_spider = true
+				desert_spider = true
+				ice_spider = true
+				cactus_spine = true
+				ocean_spider = true
+				ice_snowball = true
+				sculk_spider = true
+				cavern_spider = true
+				mushroom_spider = true
+				swamp_spider = true
+				savanna_spider = true
+
+			[light_sources.settings.entities.artifacts]
+				mimic = true
+
+			[light_sources.settings.entities.waves]
+				waves = true
+
+			[light_sources.settings.entities.royalvariations]
+				royal_arrow = true
+				royal_bomb_projectile = true
+				royal_skeleton = true
+				royal_bomb = true
+				spectral_anvil = true
+				royal_zombie = true
+				royal_enderman = true
+				royal_ender_pearl = true
+				royal_creeper = true
+				net = true
+
+			[light_sources.settings.entities.takesapillage]
+				archer = true
+				skirmisher = true
+				clay_golem = true
+				legioner = true
+
+			[light_sources.settings.entities.zetter]
+				easel_entity = true
+				custom_painting_entity = true
+
+			[light_sources.settings.entities.blueprint]
+				chest_boat = true
+				falling_block = true
+				boat = true
+
+			[light_sources.settings.entities.caverns_and_chasms]
+				copper_golem = true
+				rat = true
+				ricochet_arrow = true
+				oxidized_copper_golem = true
+				grazer = true
+				mime = true
+				saddled_grazer = true
+				cavefish = true
+				peeper = true
+				blunt_arrow = true
+				glare = true
+				kunai = true
+				deeper = true
+				tmt = true
+				large_arrow = true
+				tmt_minecart = true
+				lost_goat = true
+				evendeeper = true
+				bejeweled_pearl = true
+
+			[light_sources.settings.entities.dummmmmmy]
+				target_dummy = true
+
+			[light_sources.settings.entities.bclib]
+				chair = true
+
+			[light_sources.settings.entities.golemoverhaul]
+				hay_golem = true
+				netherite_golem = true
+				terracotta_golem = true
+				candle_flame = true
+				mud_ball = true
+				coal_golem = true
+				honey_golem = true
+				barrel_golem = true
+				kelp_golem = true
+				honey_blob = true
+				candle_golem = true
+				slime_golem = true
+
+			[light_sources.settings.entities.supplementaries]
+				dispenser_minecart = true
+				slingshot_projectile = true
+				brick_projectile = true
+				plunderer = true
+				pearl_marker = true
+				falling_sack = true
+				hat_stand = true
+				pignata = true
+				bomb = true
+				falling_ash = true
+				falling_urn = true
+				cannonball = true
+				red_merchant = true
+				cannon_boat = true
+				rope_arrow = true
+				slimeball_projectile = true
+
+			[light_sources.settings.entities.corpse]
+				corpse = true
+
+			[light_sources.settings.entities.wither_spawn_animation]
+				animated_altar_min_x = true
+				animated_altar_z = true
+				animated_altar_bygone_min_z = true
+				animated_altar_bygone_min_x = true
+				animated_altar_storm_soil_x = true
+				animated_altar_storm_z = true
+				animated_altar_min_z = true
+				animated_altar_storm_x = true
+				animated_altar_x = true
+				animated_altar_soil_x = true
+				animated_altar_bygone_z = true
+				animated_altar_soil_z = true
+				animated_altar_bygone_x = true
+				animated_altar_storm_soil_min_x = true
+				animated_altar_storm_soil_min_z = true
+				animated_altar_storm_min_x = true
+				animated_altar_storm_soil_z = true
+				animated_altar_storm_min_z = true
+				animated_altar_soil_min_z = true
+				animated_altar_soil_min_x = true
+
+			[light_sources.settings.entities.minecraft]
+				zombie_horse = true
+				axolotl = true
+				egg = true
+				zoglin = true
+				spawner_minecart = true
+				allay = true
+				llama = true
+				mule = true
+				bat = true
+				husk = true
+				camel = true
+				experience_bottle = true
+				rabbit = true
+				firework_rocket = true
+				silverfish = true
+				happy_ghast = true
+				giant = true
+				drowned = true
+				creaking = true
+				item = true
+				goat = true
+				horse = true
+				vindicator = true
+				minecart = true
+				spectral_arrow = true
+				llama_spit = true
+				mooshroom = true
+				glow_item_frame = true
+				snowball = true
+				tnt = true
+				parrot = true
+				creeper = true
+				lightning_bolt = true
+				tadpole = true
+				ravager = true
+				custom_boat = true
+				evoker_fangs = true
+				tropical_fish = true
+				chest_minecart = true
+				slime = true
+				parched = true
+				pillager = true
+				area_effect_cloud = true
+				cushion = true
+				piglin = true
+				blaze = true
+				endermite = true
+				end_crystal = true
+				zombie = true
+				ender_pearl = true
+				item_display = true
+				breeze_wind_charge = true
+				guardian = true
+				fireball = true
+				illusioner = true
+				eye_of_ender = true
+				wither_skull = true
+				wolf = true
+				zombie_nautilus = true
+				zombie_villager = true
+				tnt_minecart = true
+				block_display = true
+				elder_guardian = true
+				chest_boat = true
+				small_fireball = true
+				boat = true
+				strider = true
+				cave_spider = true
+				witch = true
+				cod = true
+				snow_golem = true
+				spider = true
+				command_block_minecart = true
+				panda = true
+				bee = true
+				arrow = true
+				cow = true
+				magma_cube = true
+				pig = true
+				skeleton = true
+				frog = true
+				hoglin = true
+				armadillo = true
+				armor_stand = true
+				experience_orb = true
+				dolphin = true
+				stray = true
+				shulker = true
+				turtle = true
+				salmon = true
+				wither_skeleton = true
+				vex = true
+				wandering_trader = true
+				piglin_brute = true
+				nautilus = true
+				breeze = true
+				ocelot = true
+				furnace_minecart = true
+				item_frame = true
+				phantom = true
+				ender_dragon = true
+				sulfur_cube = true
+				leash_knot = true
+				evoker = true
+				marker = true
+				glow_squid = true
+				warden = true
+				squid = true
+				shulker_bullet = true
+				enderman = true
+				dragon_fireball = true
+				copper_golem = true
+				chicken = true
+				sniffer = true
+				custom_chest_boat = true
+				trader_llama = true
+				donkey = true
+				bogged = true
+				fox = true
+				camel_husk = true
+				iron_golem = true
+				zombified_piglin = true
+				cat = true
+				wind_charge = true
+				ghast = true
+				sheep = true
+				player = true
+				pufferfish = true
+				potion = true
+				trident = true
+				villager = true
+				ominous_item_spawner = true
+				skeleton_horse = true
+				fishing_bobber = true
+				text_display = true
+				polar_bear = true
+				hopper_minecart = true
+				falling_block = true
+				painting = true
+				interaction = true
+				wither = true
+
+			[light_sources.settings.entities.farmersdelight]
+				rotten_tomato = true
+
+			[light_sources.settings.entities.starcatcher]
+				fishing_bob = true
+
+			[light_sources.settings.entities.simplyswords]
+				death_knell_visual = true
+				revival_candle_visual = true
+				chain_lightning_visual = true
+
+			[light_sources.settings.entities.endermanoverhaul]
+				flower_fields_enderman = true
+				coral_enderman = true
+				windswept_hills_enderman = true
+				ender_bullet = true
+				icy_pearl = true
+				summoner_pearl = true
+				nether_wastes_enderman = true
+				soul_pearl = true
+				mushroom_fields_enderman = true
+				snowy_enderman = true
+				soulsand_valley_enderman = true
+				axolotl_pet_enderman = true
+				hammerhead_pet_enderman = true
+				savanna_enderman = true
+				ice_spikes_enderman = true
+				desert_enderman = true
+				spirit = true
+				ancient_pearl = true
+				end_enderman = true
+				corrupted_pearl = true
+				crimson_forest_enderman = true
+				bubble_pearl = true
+				warped_pearl = true
+				cave_enderman = true
+				dark_oak_enderman = true
+				crimson_pearl = true
+				end_islands_enderman = true
+				swamp_enderman = true
+				scarab = true
+				warped_forest_enderman = true
+				badlands_enderman = true
+				pet_enderman = true
+
+			[light_sources.settings.entities.regions_unexplored]
+				chest_boat = true
+				boat = true
+				ashen = true
+
+			[light_sources.settings.entities.biomesoplenty]
+				chest_boat = true
+				boat = true
+
+			[light_sources.settings.entities.another_furniture]
+				seat = true
+
+			[light_sources.settings.entities.unusualend]
+				bolok = true
+				glub = true
+				void_arrow_projectile = true
+				void_bomb = true
+				small_enderbulb = true
+				leeching_charge_projectile = true
+				benevolent_leeching_charge_projectile = true
+				dragling = true
+				block_updater = true
+				spunkler = true
+				bluk = true
+				undead_enderling = true
+				wandering_pearl_projectile = true
+				enderblob_queen = true
+				bond_leeching_charge_projectile = true
+				void_crack = true
+				summoned_dragling = true
+				endstone_golem = true
+				warped_balloon_proj = true
+				ender_blob = true
+				shiny_grenade_projectile = true
+				warped_balloon = true
+				enderbulb = true
+				phantom_arrow_projectile = true
+				ender_firefly = true
+				endstone_trapper = true
+
+			[light_sources.settings.entities.atmospheric]
+				tetra = true
+				orange_vapor_cloud = true
+				passion_fruit_seed = true
+				cochineal = true
+				dragon_fruit = true
+
+			[light_sources.settings.entities.cnb]
+				cactem = true
+				lizard_egg = true
+				sporeling = true
+				lilytad = true
+				thrown_cactem_spear = true
+				cindershell = true
+				yeti = true
+				lizard = true
+				little_grebe = true
+				end_whale = true
+				minipad = true
+
+			[light_sources.settings.entities.cataclysm]
+				void_shard = true
+				urchinkin = true
+				portal_abyss_blast = true
+				urchin_spike = true
+				the_leviathan_tongue = true
+				tidal_hook = true
+				bolt_strike = true
+				octo_ink = true
+				deepling_brute = true
+				dimensional_rift = true
+				lightning_area_effect = true
+				wither_missile = true
+				scylla_ceraunus = true
+				clawdian = true
+				ender_golem = true
+				wither_howitzer = true
+				screen_shake = true
+				lionfish_spike = true
+				ignis_fireball = true
+				void_howitzer = true
+				the_prowler = true
+				deepling_priest = true
+				cindaria = true
+				poison_dart = true
+				abyss_orb = true
+				ignited_revenant = true
+				spark = true
+				abyss_mark = true
+				ignited_berserker = true
+				sandstorm_projectile = true
+				netherite_monstrosity = true
+				the_leviathan = true
+				phantom_arrow = true
+				lionfish = true
+				deepling = true
+				kobolediator = true
+				blazing_bone = true
+				ender_guardian_bullet = true
+				wither_smoke_effect = true
+				flame_strike = true
+				brontes = true
+				laser_beam = true
+				ancient_desert_stele = true
+				coral_bardiche = true
+				ender_guardian = true
+				deepling_warlock = true
+				lightning_storm = true
+				maledictus = true
+				wall_watcher = true
+				cm_falling_block = true
+				deepling_angler = true
+				amethyst_crab = true
+				lightning_spear = true
+				ignis_abyss_fireball = true
+				coral_spear = true
+				abyss_blast_portal = true
+				royal_draugr = true
+				water_spear = true
+				wither_homing_missile = true
+				the_harbinger = true
+				drowned_host = true
+				death_laser_beam = true
+				mini_abyss_blast = true
+				lava_bomb = true
+				void_scatter_arrow = true
+				axe_blade = true
+				player_ceraunus = true
+				storm_serpent = true
+				earthquake = true
+				ancient_remnant = true
+				coral_golem = true
+				modern_remnant = true
+				sky_color = true
+				abyss_blast = true
+				void_rune = true
+				draugr = true
+				flame_jet = true
+				netherite_ministrosity = true
+				ignis = true
+				koboleton = true
+				ashen_breath = true
+				eye_of_dungeon = true
+				sandstorm = true
+				endermaptera = true
+				elite_draugr = true
+				the_watcher = true
+				wave = true
+				flare_bomb = true
+				accretion = true
+				cursed_sandstorm = true
+				aptrgangr = true
+				abyss_mine = true
+				void_vortex = true
+				coralssus = true
+				wadjet = true
+				abyss_portal = true
+				the_baby_leviathan = true
+				scylla = true
+				amethyst_cluster_projectile = true
+				symbiocto = true
+				hippocamtus = true
+				tidal_tentacle = true
+				phantom_halberd = true
+
+			[light_sources.settings.entities.quark]
+				quark_boat = true
+				dyed_item_frame = true
+				stool = true
+				skull_pike = true
+				toretoise = true
+				gravisand = true
+				parrot_egg = true
+				stoneling = true
+				foxhound = true
+				torch_arrow = true
+				wraith = true
+				shiba = true
+				totem = true
+				forgotten = true
+				quark_chest_boat = true
+				glass_frame = true
+				crab = true
+				pickarang = true
+				flamerang = true
+				soul_bead = true
+
+			[light_sources.settings.entities.ecologics]
+				squirrel = true
+				chest_boat = true
+				boat = true
+				penguin = true
+				coconut_crab = true
+
+			[light_sources.settings.entities.mynethersdelight]
+				strider_rock = true
+
+			[light_sources.settings.entities.crittersandcompanions]
+				snail = true
+				jumping_spider = true
+				shima_enaga = true
+				mud_ball = true
+				roly_poly = true
+				ladybug = true
+				weevil = true
+				otter = true
+				dragonfly = true
+				stick_bug = true
+				leaf_insect = true
+				stag_beetle = true
+				koi_fish = true
+				dumbo_octopus = true
+				grappling_hook = true
+				ferret = true
+				red_panda = true
+				sea_bunny = true
+
+			[light_sources.settings.entities.betterarcheology]
+				bombentity = true
+
+			[light_sources.settings.entities.netherexotics]
+				moloch = true
+				rambutan_thorn_projectile = true
+				moloch_egg_projectile = true
+
+			[light_sources.settings.entities.creeperoverhaul]
+				swamp_creeper = true
+				bamboo_creeper = true
+				jungle_creeper = true
+				cave_creeper = true
+				beach_creeper = true
+				savannah_creeper = true
+				spruce_creeper = true
+				hills_creeper = true
+				birch_creeper = true
+				snowy_creeper = true
+				badlands_creeper = true
+				ocean_creeper = true
+				desert_creeper = true
+				dark_oak_creeper = true
+				dripstone_creeper = true
+				mushroom_creeper = true
+
+			[light_sources.settings.entities.lootr]
+				lootr_minecart = true
+				item_frame = true
+
+			[light_sources.settings.entities.cold_sweat]
+				chameleon = true
+
+			[light_sources.settings.entities.wan_ancient_beasts]
+				surfer = true
+				ginkgo_chest_boat = true
+				ginkgo_boat = true
+				raider = true
+				paleontologist = true
+				glider = true
+				snatcher = true
+				walker = true
+				charger = true
+				eater = true
+				toxlacanth = true
+				soarer = true
+				tamer = true
+				crusher = true
+
+			[light_sources.settings.entities.betterend]
+				dragonfly = true
+				shadow_walker = true
+				cubozoa = true
+				silk_moth = true
+				end_slime = true
+				end_fish = true
+
+			[light_sources.settings.block_entities.tide]
+				wooden_crate = true
+				purpur_crate = true
+				obsidian_crate = true
+				fish_display = true
+
+			[light_sources.settings.block_entities.treechop]
+				chopped_log = true
+
+			[light_sources.settings.block_entities.mowziesmobs]
+				gong_entity = true
+
+			[light_sources.settings.block_entities.easyanvils]
+				anvil = true
+
+			[light_sources.settings.block_entities.alexsmobs]
+				capsid_te = true
+				transmutation_table = true
+				void_worm_beak_te = true
+				leafcutter_anthill_te = true
+				sculk_boomer = true
+				terrapin_egg_te = true
+
+			[light_sources.settings.block_entities.amendments]
+				wall_lantern = true
+				carpeted_block = true
+				skull_candle = true
+				tool_hook = true
+				water_lily_pad = true
+				hanging_flower_pot = true
+				skull_pile = true
+				ceiling_banner = true
+				cauldron_hack = true
+				liquid_cauldron = true
+
+			[light_sources.settings.block_entities.culturaldelights]
+				vat_block_entity = true
+				oven_block_entity = true
+
+			[light_sources.settings.block_entities.easymagic]
+				enchanting_table = true
+
+			[light_sources.settings.block_entities.villagerretaliation]
+				sell_box = true
+				payment_box = true
+
+			[light_sources.settings.block_entities.galosphere]
+				mole_burrow = true
+				shadow_frame = true
+				gilded_beads = true
+				echo_altar = true
+				burrow_anchor = true
+				glow_ink_clumps = true
+				cordyceps = true
+
+			[light_sources.settings.block_entities.minersdelight]
+				copper_pot = true
+				sticky_basket = true
+
+			[light_sources.settings.block_entities.visualworkbench]
+				crafting_table = true
+
+			[light_sources.settings.block_entities.naturalist]
+				ant_hill = true
+				snail_shell = true
+
+			[light_sources.settings.block_entities.farmerscontracts]
+				contract_board = true
+				contract_box = true
+
+			[light_sources.settings.block_entities.upgrade_aquatic]
+				bedroll = true
+				elder_eye = true
+
+			[light_sources.settings.block_entities.immersive_weathering]
+				icicle = true
+
+			[light_sources.settings.block_entities.sootychimneys]
+				chimney = true
+
+			[light_sources.settings.block_entities.arts_and_crafts]
+				custom_bed_block_entity = true
+				flower_pot_block_entity = true
+				custom_decorated_pot_block_entity = true
+
+			[light_sources.settings.block_entities.citadel]
+				lectern = true
+
+			[light_sources.settings.block_entities.numismaticoverhaul]
+				piggy_bank = true
+				shop = true
+
+			[light_sources.settings.block_entities.storagedelight]
+				bookshelf_door = true
+				glass_cabinet = true
+				drawer_door = true
+				cabinet_variant = true
+				drawer = true
+				countertop = true
+				small_drawers = true
+				drawer_books = true
+
+			[light_sources.settings.block_entities.everycomp]
+				q_trapped_chest = true
+				q_chest = true
+
+			[light_sources.settings.block_entities.zetter]
+				artist_table_tile_entity = true
+
+			[light_sources.settings.block_entities.blueprint]
+				sign = true
+				chest = true
+				hanging_sign = true
+				chiseled_bookshelf = true
+				beehive = true
+				trapped_chest = true
+
+			[light_sources.settings.block_entities.caverns_and_chasms]
+				cupric_campfire = true
+				atoning_table = true
+				splurter = true
+				hold_pressure_plate = true
+				storage_duct_hatch = true
+				roller_door_header = true
+				dimmer = true
+				storage_duct = true
+				lift_plate = true
+				hold_button = true
+				roller_door = true
+				toolbox = true
+				hoop = true
+				scatterer = true
+				deeper_head = true
+				skull = true
+				resistor = true
+				lift_button = true
+				winch = true
+
+			[light_sources.settings.block_entities.bclib]
+				furnace = true
+				barrel = true
+				chest = true
+
+			[light_sources.settings.block_entities.supplementaries]
+				pedestal = true
+				clock_block = true
+				blackboard = true
+				flag = true
+				sack = true
+				speaker_block = true
+				key_lockable_tile = true
+				bubble_block = true
+				cannon = true
+				bellows = true
+				notice_board = true
+				jar_boat = true
+				tater_in_a_jar = true
+				cage = true
+				spider_head = true
+				lunch_basket = true
+				rope_buntings = true
+				bamboo_spikes = true
+				trapped_present = true
+				hourglass = true
+				wind_vane = true
+				moving_slidy_block = true
+				doormat = true
+				jar = true
+				spring_launcher_arm = true
+				moving_pulley_block = true
+				way_sign = true
+				item_shelf = true
+				enderman_head = true
+				turn_table = true
+				faucet = true
+				structure_temp = true
+				block_generator = true
+				book_pile = true
+				rope_knot = true
+				statue = true
+				goblet = true
+				urn = true
+				flower_box = true
+				pulley_block = true
+				globe = true
+				timber_frame = true
+				suspicious_gravel_bricks = true
+				safe = true
+				present = true
+
+			[light_sources.settings.block_entities.minecraft]
+				bed = true
+				calibrated_sculk_sensor = true
+				furnace = true
+				dropper = true
+				sign = true
+				hanging_sign = true
+				smoker = true
+				trial_spawner = true
+				campfire = true
+				vault = true
+				creaking_heart = true
+				chest = true
+				sculk_shrieker = true
+				enchanting_table = true
+				structure_block = true
+				sculk_catalyst = true
+				bell = true
+				end_gateway = true
+				shelf = true
+				beacon = true
+				command_block = true
+				jigsaw = true
+				mob_spawner = true
+				decorated_pot = true
+				blast_furnace = true
+				daylight_detector = true
+				jukebox = true
+				brewing_stand = true
+				sculk_sensor = true
+				copper_golem_statue = true
+				brushable_block = true
+				conduit = true
+				beehive = true
+				dispenser = true
+				copper_chest = true
+				lectern = true
+				crafter = true
+				potent_sulfur = true
+				skull = true
+				barrel = true
+				piston = true
+				end_portal = true
+				shulker_box = true
+				banner = true
+				ender_chest = true
+				comparator = true
+				hopper = true
+				chiseled_bookshelf = true
+				trapped_chest = true
+
+			[light_sources.settings.block_entities.farmersdelight]
+				basket = true
+				canvas_sign = true
+				stove = true
+				cutting_board = true
+				hanging_canvas_sign = true
+				skillet = true
+				cabinet = true
+				cooking_pot = true
+
+			[light_sources.settings.block_entities.moonlight]
+				spawn_box = true
+
+			[light_sources.settings.block_entities.gardens_of_the_dead]
+				sign = true
+				hanging_sign = true
+
+			[light_sources.settings.block_entities.biomesoplenty]
+				sign = true
+				hanging_sign = true
+				anomaly = true
+
+			[light_sources.settings.block_entities.endersdelight]
+				endstone_stove = true
+				void_pepper_bush_be = true
+
+			[light_sources.settings.block_entities.endrem]
+				ancient_portal_frame_entity = true
+
+			[light_sources.settings.block_entities.valhelsia_structures]
+				dungeon_door = true
+				jar = true
+				special_spawner = true
+				explorers_tent = true
+				giant_fern = true
+
+			[light_sources.settings.block_entities.another_furniture]
+				service_bell = true
+				drawer = true
+				planter_box = true
+				shelf = true
+
+			[light_sources.settings.block_entities.unusualend]
+				gloopslate_pedestral = true
+				warping_waystone = true
+				pearlescent_infuser = true
+				purpur_tank = true
+				building_inhibitor = true
+				ancient_podium = true
+				fading_block = true
+				warped_chest = true
+
+			[light_sources.settings.block_entities.bountiful]
+				board-be = true
+
+			[light_sources.settings.block_entities.farmersrespite]
+				kettle = true
+
+			[light_sources.settings.block_entities.cataclysm]
+				mechanical_fusion_anvil = true
+				sadsotne_ignite_trap = true
+				goddess_statue = true
+				altar_of_abyss = true
+				cursed_tombstone = true
+				boss_respawner = true
+				altar_of_amethyst = true
+				emp = true
+				obsidian_explosion_trap_bricks = true
+				cataclysm_skull = true
+				door_of_seal = true
+				altar_of_fire = true
+				abyssal_egg = true
+				altar_of_void = true
+
+			[light_sources.settings.block_entities.quark]
+				monster_box = true
+				lootr_variant_chest = true
+				chute = true
+				lootr_variant_trapped_chest = true
+				variant_chest = true
+				crate = true
+				magnet = true
+				variant_trapped_chest = true
+				cloud = true
+				tiny_potato = true
+				matrix_enchanting = true
+				feeding_trough = true
+				variant_furnace = true
+				ender_watcher = true
+				pipe = true
+				magnetized_block = true
+
+			[light_sources.settings.block_entities.ecologics]
+				pot = true
+				sign = true
+				hanging_sign = true
+
+			[light_sources.settings.block_entities.mynethersdelight]
+				mnd_sign = true
+				blazier = true
+				mnd_hsign = true
+				nether_stove = true
+
+			[light_sources.settings.block_entities.backpacked]
+				backpack_dock = true
+				shelf = true
+
+			[light_sources.settings.block_entities.betterarcheology]
+				guardian_fossil = true
+				radiance_totem = true
+				chicken_fossil = true
+				sus_block = true
+				villager_fossil = true
+				archeology_table = true
+				flee_from = true
+				skeleton_flee_from = true
+
+			[light_sources.settings.block_entities.lootr]
+				lootr_trapped_chest = true
+				lootr_chest = true
+				lootr_inventory = true
+				lootr_shulker = true
+				lootr_barrel = true
+				brushable_block = true
+				decorated_pot = true
+
+			[light_sources.settings.block_entities.cold_sweat]
+				thermolith = true
+				boiler = true
+				hearth = true
+				icebox = true
+
+			[light_sources.settings.block_entities.lodestone]
+				sign = true
+				multiblock_component = true
+
+			[light_sources.settings.block_entities.betterend]
+				pedestal = true
+				hydrother_malvent = true
+				infusion_pedestal = true
+				end_stone_smelter = true
+				eternal_pedestal = true
+				flower_pot = true
+
+			[light_sources.settings.block_entities.wan_ancient_beasts]
+				suspicious_ice = true
+				walker_skull = true
+				charger_skull = true
+				sign = true
+				hanging_sign = true
+				raider_skull = true
+				surfer_skull = true
+				snatcher_skull = true
+				eater_skull = true
+				glider_skull = true
+				soarer_skull = true
+				crusher_skull = true
+				sniffer_skull = true

@@ -1,0 +1,18 @@
+filename = 'antique-atlas-neoforge-2.1.1-1.21-neoforge (1).jar'
+name = 'Antique Atlas Neoforge'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'antique-atlas-neoforge-2.1.1+1.21-neoforge.jar'
+
+[download]
+hash = '08999586dfe84da3d9468a71bcad22fdd1ae405b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9368780
+project-id = 1748892

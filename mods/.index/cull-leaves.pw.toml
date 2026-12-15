@@ -1,0 +1,21 @@
+filename = 'cullleaves-neoforge-4.1.1+1.21.1.jar'
+name = 'Cull Leaves'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'CullLeaves 4.1.1 - Neoforge 1.21.1'
+
+[download]
+hash = '0ea35e716f486a0607e01db8928ff7bea8148b39'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7324167
+project-id = 423254
+
+[[x-prismlauncher-dependencies]]
+addonId = '488090'
+type = 'REQUIRED'

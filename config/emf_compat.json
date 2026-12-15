@@ -1,0 +1,8 @@
+{
+  "configVersion": 1,
+  "booleans": {
+    "quark.bodyFollowArms": false,
+    "quark.enabled": false
+  },
+  "numbers": {}
+}

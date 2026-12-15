@@ -1,0 +1,18 @@
+filename = 'portfolio-1.21.1-1.6.0-neoforge.jar'
+name = 'Portfolio'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Portfolio 1.21.1-1.6.0-Neoforge'
+
+[download]
+hash = 'c08c93235378e6ccfbedbc8f970463fa74078c7b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8634873
+project-id = 851131

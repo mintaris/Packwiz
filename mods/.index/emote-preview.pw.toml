@@ -1,0 +1,21 @@
+filename = 'emotepreview-V1.jar'
+name = 'Emote Preview'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'emotepreview-V1.jar'
+
+[download]
+hash = '70ce6091fc13e17899e86a0ee3c755f7ccd05057'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9502340
+project-id = 1790587
+
+[[x-prismlauncher-dependencies]]
+addonId = '403422'
+type = 'REQUIRED'

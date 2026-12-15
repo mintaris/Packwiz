@@ -1,0 +1,7 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"cataclysm:ignitium_elytra_chestplate"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cataclysm:ignitium_chestplate"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:crafting_table"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"caverns_and_chasms:bejeweled_anvil"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

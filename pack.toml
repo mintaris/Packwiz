@@ -1,0 +1,13 @@
+name = "MintCraft"
+author = "Mintaris"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "0f909fb1bfe1111358b6f77234d90e16a27b5b8f101efedef2387e270d35d46c"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.265"

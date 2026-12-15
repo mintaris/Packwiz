@@ -1,0 +1,25 @@
+filename = 'takesapillage-neoforge-1.0.13+mc1.21.1.jar'
+name = 'It Takes a Pillage Continuation'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'It Takes a Pillage Continuation 1.0.13'
+
+[download]
+hash = '5bd588f08b8a6e783d8dc20860373e8b01f8e2df'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9018153
+project-id = 1111063
+
+[[x-prismlauncher-dependencies]]
+addonId = '667299'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '570073'
+type = 'REQUIRED'

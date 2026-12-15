@@ -1,0 +1,93 @@
+#Terrain system - records layers of blocks and biomes for maps to render
+#DISABLED prevents loading, FROZEN loads but prevents updates, DYNAMIC loads with addons or on servers, ENABLED always loads
+#Allowed Values: DISABLED, FROZEN, DYNAMIC, ENABLED
+terrain = "DYNAMIC"
+#Structure system - records structure identifiers and piece data for specialized maps and utilities to render
+#DISABLED prevents loading, FROZEN loads but prevents updates, DYNAMIC loads with addons or on servers, ENABLED always loads
+#Allowed Values: DISABLED, FROZEN, DYNAMIC, ENABLED
+structures = "DYNAMIC"
+#Landmark system - a generic record of both player-owned waypoints and server-owned POIs, accessible via API
+#DISABLED prevents loading, FROZEN loads but prevents updates, DYNAMIC loads with addons or on servers, ENABLED always loads
+#Allowed Values: DISABLED, FROZEN, DYNAMIC, ENABLED
+landmarks = "DYNAMIC"
+#Logs structure discovery to the action bar.
+#E.g. 'Discovered Village Plains at [91, 63, -54]'
+discoveryMessages = false
+#Force-enables the following commands.
+#waypoints/landmarks raw | prints the raw SNBT of a landmark
+debugCommands = false
+#Ignores chunk changes that don't affect the amount of air in the chunk
+#Saves on performance, a little inaccurate sometimes.
+lazyClientUpdating = true
+#[Server] Summarises loaded chunks on a background thread instead of the server thread.
+#Same map data; turn off to go back to summarising in place.
+asyncChunkSummaries = true
+#Ignores known landmarks when syncing landmarks to the client
+#A temporary fix until landmarks have some kind of revision counter
+forceUpdateLandmarks = true
+#Logs what Surveyor does to latest.log, prefixed [Surveyor/debug]: chunk summaries, region saves, structures, landmarks, POIs, packets, share groups and the world id.
+#Busy activity is summed up every 100 ticks. Also on with the JVM argument -Dsurveyor.debug=true.
+debug = false
+
+[networking]
+	#[Server] Whether to place every player in a single share group
+	#Disables /surveyor share and /surveyor unshare
+	globalSharing = true
+	#How much terrain data to send to clients
+	#SERVER sends server-known data, GROUP sends group-known data, SOLO sends player-known data, NONE sends no data
+	#Allowed Values: NONE, SOLO, GROUP, SERVER
+	terrain = "GROUP"
+	#How much structure data to send to clients
+	#SERVER sends server-known data, GROUP sends group-known data, SOLO sends player-known data, NONE sends no data
+	#When NONE, clients will never see structures
+	#Allowed Values: NONE, SOLO, GROUP, SERVER
+	structures = "GROUP"
+	#Which landmarks to sync between client and server
+	#SERVER sync server-known landmarks, GROUP sends group-known landmarks, SOLO sends player-known landmarks, NONE sends no landmarks
+	#Allowed Values: NONE, SOLO, GROUP, SERVER
+	landmarks = "GROUP"
+	#Which waypoints (player-created landmarks) to sync between client and server
+	#When SERVER, players can see (but not edit) all waypoints, including potentially offensive names
+	#When GROUP, players can see (but not edit) waypoints created by players in their share group
+	#When SOLO, player-created waypoints will be stored on the server as a backup
+	#When NONE, waypoint data will never be synced (e.g. for privacy)
+	#Allowed Values: NONE, SOLO, GROUP, SERVER
+	waypoints = "GROUP"
+	#[Server] How much player position data to send to clients
+	#SERVER sends all players positions, GROUP sends just group players, SOLO sends nothing, NONE sends nothing
+	#Players will only see the offline positions of their group members, or players who disconnected while they were online.
+	#Allowed Values: NONE, SOLO, GROUP, SERVER
+	positions = "SERVER"
+	#[Server] Ticks per terrain region load for batch update - lower is more frequent
+	# Default: 20
+	# Range: 1 ~ 200
+	terrainTicks = 20
+	#[Server] Ticks per position update - lower is more frequent
+	# Default: 1
+	# Range: 1 ~ 200
+	positionTicks = 1
+	#[Server] Don't send the positions of players in spectator mode or with invisibility; others keep seeing their last visible position.
+	hideHiddenPlayers = true
+
+[builtins]
+	#Which block entities to preserve data for when creating block landmarks.
+	allowedBlockEntities = ["minecraft:banner"]
+	#Which points of interest to automatically add block landmarks for.
+	poiLandmarks = ["minecraft:lodestone"]
+	#Whether points of interest placed by world generation (e.g. lodestones in structures) also get landmarks.
+	#They are added once their chunk has fully loaded.
+	poiLandmarksFromWorldgen = true
+	#Whether to automatically add specialised nether portal POI landmarks.
+	#Creates one landmark for each nether portal, instead of one per portal block.
+	netherPortalLandmarks = true
+	#Whether to automatically add player death waypoints
+	playerDeathWaypoints = true
+	#Allows recording terrain and waypoints from map items by sneak+using them at a cartography table.
+	#Viable blocks configured via #surveyor:record_from_map
+	recordFromMapItems = true
+	#Map decoration types that are NOT recorded as landmarks when recording from map items.
+	disabledRecordIcons = ["minecraft:player_off_limits", "minecraft:player_off_map", "minecraft:player", "minecraft:frame"]
+	#Allows recording terrain to map items by sneak+using them at a cartography table.
+	#Viable blocks configured via #surveyor:record_to_map
+	#Allowed Values: NONE, EXPLORER, COLOR
+	recordToMapItems = "EXPLORER"

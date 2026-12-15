@@ -1,0 +1,12 @@
+{
+  "preferences": {
+    "sha256-e0b203e7383527a5978f1f093c2953a7f2d6198a6d151ea7afcba42922f05f33": {
+      "modelType": "classic",
+      "favorite": true
+    },
+    "sha256-dd4d320f3758018d8f96694e96d7e9a90ef8f12358baa4eae9a3276aedea3396": {
+      "modelType": "auto",
+      "favorite": false
+    }
+  }
+}

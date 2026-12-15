@@ -1,0 +1,29 @@
+filename = 'BetterEnd-21.0.40.jar'
+name = 'Better End'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'BetterEnd-21.0.40 [1.21.1]'
+
+[download]
+hash = '387e9222182469a6fb6b4fc7479e75ad9be3c7b1'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9750314
+project-id = 1422294
+
+[[x-prismlauncher-dependencies]]
+addonId = '1422283'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1422273'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1422284'
+type = 'REQUIRED'

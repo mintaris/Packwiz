@@ -1,0 +1,68 @@
+{
+  "configVersion": 1,
+  "showSkinPreviewOverlay": false,
+  "overlayPosition": "BOTTOM_RIGHT",
+  "previewScale": 30,
+  "guiScale": 1,
+  "enablePlayerPreviewCustomization": false,
+  "showTitleScreenPreview": true,
+  "showPauseMenuPreview": true,
+  "compactChangeSkinButton": false,
+  "hudOverlayRotation": 20.0,
+  "sizeModelPreviewPercentageTitleScreen": 0,
+  "sizeModelPreviewPercentageSkinMenu": 0,
+  "sizeModelPreviewPercentageCapeMenu": 0,
+  "sizeModelPreviewPercentagePauseMenu": 0,
+  "sizeModelPreviewPercentageHudOverlay": 30,
+  "positionOffsetXTitleScreen": 0,
+  "positionOffsetYTitleScreen": 0,
+  "positionOffsetXSkinMenu": 0,
+  "positionOffsetYSkinMenu": 0,
+  "positionOffsetXCapeMenu": 0,
+  "positionOffsetYCapeMenu": 0,
+  "positionOffsetXPauseMenu": 0,
+  "positionOffsetYPauseMenu": 0,
+  "positionOffsetXHudOverlay": 0,
+  "positionOffsetYHudOverlay": 0,
+  "animationSpeed": 1.0,
+  "enableSmoothRotation": true,
+  "capeAnimationSpeeds": {
+    "known:rickroll": 0.39754027
+  },
+  "maxCachedTextures": 100,
+  "networkTimeout": 5000,
+  "disableSkinTransparency": false,
+  "hideBuiltInCapes": false,
+  "favoriteCapes": [],
+  "skinSortMode": "ALPHABETICAL",
+  "skinListRows": true,
+  "menuBackgroundStyle": "vanilla_blur",
+  "enablePlayerOwnSkinSystem": true,
+  "activeSkinHash": "sha256-e0b203e7383527a5978f1f093c2953a7f2d6198a6d151ea7afcba42922f05f33",
+  "activeCpmModelHash": "",
+  "pendingCpmSkinModeReset": true,
+  "activeModelType": "auto",
+  "activeCapeHash": "known:__NONE__",
+  "activeElytraId": "",
+  "playerOwnSkinHash": "sha256-541d1334bf97f9f3f23bdfb53397a3e321ca93080da77fab50268fe62b556185",
+  "playerOwnSkinHidden": false,
+  "capesFollowSkins": true,
+  "sharedLibraryPreferencesMerged": true,
+  "playerOwnSkinTexture": "https://textures.minecraft.net/texture/541d1334bf97f9f3f23bdfb53397a3e321ca93080da77fab50268fe62b556185",
+  "playerOwnSkinAccount": "decf9d07-b389-37bf-acd6-32b4c9bab072:Mintaris",
+  "accountSkins": {
+    "skins": {
+      "d882abd0-b0fe-457d-8b2e-3789c91575de:Mintarisㅤ": "sha256-c614ccb3c2adede5fd1c81038270c90a8e859a3ecc076508a06a6870f66ab5a9",
+      "decf9d07-b389-37bf-acd6-32b4c9bab072:Mintaris": "sha256-e0b203e7383527a5978f1f093c2953a7f2d6198a6d151ea7afcba42922f05f33",
+      "fae9920a-c195-39ff-8994-547070bac06f:MintAdm": "sha256-e0b203e7383527a5978f1f093c2953a7f2d6198a6d151ea7afcba42922f05f33"
+    },
+    "migrated": true
+  },
+  "accountNicknames": {
+    "nicknames": {}
+  },
+  "accountHiddenArmor": {
+    "hidden": {},
+    "cosmetics": {}
+  }
+}

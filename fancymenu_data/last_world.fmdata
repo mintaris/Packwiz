@@ -1,0 +1,7 @@
+type = last_world
+
+last_world {
+  is_server = false
+  world = D:/ElyPrismLauncher/instances/Server 1.21.1/minecraft/saves/Новый мир (6)
+}
+

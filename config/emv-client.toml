@@ -1,0 +1,18 @@
+#Show custom chicken variants.
+chicken = true
+#Show custom cow variants.
+cow = true
+#Show custom cat variants.
+cat = true
+#Show custom pig variants.
+pig = true
+#Show custom sheep variants.
+sheep = true
+#Show custom wolf variants.
+wolf = true
+#Show custom zombie variants.
+zombie = true
+#Show custom skeleton variants.
+skeleton = true
+#Show custom spider variants.
+spider = true

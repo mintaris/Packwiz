@@ -1,0 +1,18 @@
+filename = 'Ecologics-NeoForge-1.21.1-2.3.10_1.jar'
+name = 'Ecologics'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Ecologics 2.3.10_1 (NeoForge 1.21.1)'
+
+[download]
+hash = '1ee73b3d6401f714b1adb93835f1ac99d4c2fe11'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9446424
+project-id = 570463

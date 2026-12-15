@@ -1,0 +1,41 @@
+filename = 'mobey_numismatic-1.0.0.jar'
+name = 'Mobey Numismatic'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'mobey_numismatic-1.0.0.jar'
+
+[download]
+hash = '4673626f7751645a55bef42defa450a903fb32dd'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8656536
+project-id = 1654082
+
+[[x-prismlauncher-dependencies]]
+addonId = '227875'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '568316'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1653871'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '989611'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '313970'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '307152'
+type = 'OPTIONAL'

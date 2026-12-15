@@ -1,0 +1,19 @@
+{
+  "hunger": 99.29039,
+  "happiness": 99.574234,
+  "energy": 99.716156,
+  "funLevel": 99.716156,
+  "isPeeking": false,
+  "hasBeenAwakened": true,
+  "isActivelyPeeking": false,
+  "peekTimer": 0,
+  "peekDuration": 0,
+  "isDead": false,
+  "canDie": true,
+  "hungerZeroTimestamp": -1,
+  "happinessZeroTimestamp": -1,
+  "maxPoopsCap": 10,
+  "screenWidth": 547,
+  "screenHeight": 309,
+  "poops": []
+}
