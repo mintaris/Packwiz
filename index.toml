@@ -3601,10 +3601,6 @@ file = "mods/curious_armor_stands-8.0.1.jar"
 hash = "3697b57b86bcdec9d67c528a18c6742efe8b7089f22f651565b1b814a13e10bb"
 
 [[files]]
-file = "mods/desktop.ini"
-hash = "67c7a221f0049ab952843c2bbc001d7bc6bf71762021e49b64b6e847687d194b"
-
-[[files]]
 file = "mods/drippyloadingscreen_neoforge_3.1.5_MC_1.21.1.jar"
 hash = "f1fcb6cf3cbc7a6055fed0912bf284a7c455a0830de42460943fc5e130072759"
 
