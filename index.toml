@@ -4389,6 +4389,10 @@ file = "resourcepacks/§bDer's Shaded Font §916x §3v21§8.zip"
 hash = "3647158b48530cacdb1454f743939fce846f29d235072be970ad4d4145001bb5"
 
 [[files]]
+file = "shaderpacks/BSL_v10.1.9.zip"
+hash = "0bea021966f5762306285c41234e1edb6e096ec0423a4ec5b99307df77a31d16"
+
+[[files]]
 file = "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip"
 hash = "f41db92acc585fe9ffe0cc124d6ecaea27cef9ded91129ebc2a8e60226947b2c"
 
@@ -8987,6 +8991,14 @@ hash = "de297bcb78aa6890a7d34b1b7220f65031b363c1708622e1b51263af2bfb605f"
 [[files]]
 file = "shaderpacks/Insanity-Shader-Universal-v1.650.zip"
 hash = "ed0ece7500307584a7bba09a872fde39df78fcfa1b90f3e4fac36da60e96a511"
+
+[[files]]
+file = "shaderpacks/MakeUp-UltraFast-9.6b.zip"
+hash = "c5c864c7865e5161e6dcd806f18b430fe94be5c9611a3f96644eb475f1454206"
+
+[[files]]
+file = "shaderpacks/Sildur's Vibrant Shaders v2.03 Extreme.zip"
+hash = "529231452963c44a74c832cf80f95c63a3175a59e8b0dc1524e288fe9d81ade0"
 
 [[files]]
 file = "shaderpacks/Spooklementary_v2.0.4.zip"
