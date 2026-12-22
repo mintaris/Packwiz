@@ -4237,8 +4237,8 @@ file = "mods/villager_retaliation-neoforge-1.21.1-1.0.0-beta.13-hotfix.1.jar"
 hash = "58cb93d5db4a5d4f1cce562028026a4b6f753f87b04a48956cc6d03366f1a5d2"
 
 [[files]]
-file = "mods/villagercomfort-1.1.0.jar"
-hash = "933f53c78bfca201443caace017e4e5ae8be51ee514765c5ddc076413b9831b8"
+file = "mods/villagercomfort-1.0.0.jar"
+hash = "c45045d4588abf4abe8ac91b89671cbed275e65d2fb7772f15c86c3ed96ec9dc"
 
 [[files]]
 file = "mods/visual_keybinder-1.21.1-0.1.13-neoforge.jar"
