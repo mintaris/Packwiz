@@ -4081,6 +4081,10 @@ file = "mods/radiantgear-neoforge-4.2.3+1.21.1.jar"
 hash = "1b032bda965aafc32582b08565ff8be97a7c258a72667168af51a490f41d223b"
 
 [[files]]
+file = "mods/repeatable_trial_vaults-neoforge-1.21-1.0.3.jar"
+hash = "4a13fe4fbd0738e6129caf1cfcaf7ea26949ffd6e70caf384ab67a9b99475741"
+
+[[files]]
 file = "mods/resourcefulconfig-neoforge-1.21-3.0.11.jar"
 hash = "25b4f3502d25c535004acd4a9420272fff01d2f1e2df352239fec93fdab005d4"
 
@@ -4233,6 +4237,10 @@ file = "mods/villager_retaliation-neoforge-1.21.1-1.0.0-beta.13-hotfix.1.jar"
 hash = "58cb93d5db4a5d4f1cce562028026a4b6f753f87b04a48956cc6d03366f1a5d2"
 
 [[files]]
+file = "mods/villagercomfort-1.1.0.jar"
+hash = "933f53c78bfca201443caace017e4e5ae8be51ee514765c5ddc076413b9831b8"
+
+[[files]]
 file = "mods/visual_keybinder-1.21.1-0.1.13-neoforge.jar"
 hash = "e6d5e7deb72c16fecb46e49d5fd03949ae58b4a0b34fa1279bd94b36fbf0c167"
 
@@ -4350,7 +4358,7 @@ hash = "b57faea29a041b660cd495c66007eff08145a2fe94d53d4b12085fdb8f3c3a00"
 
 [[files]]
 file = "resourcepacks/MintRuPack.zip"
-hash = "47a62c56632d8cec65f74e7fb54b85098bb12acb1f0e21df1a9bcad1bd48827c"
+hash = "c4b7333f341a940d9a679424d1061c38cf4d010eafc2119511f51a7244198366"
 
 [[files]]
 file = "resourcepacks/Modded Swords x Punchy- 1.20.1 - 1.21.1 v1.5.2.zip"
