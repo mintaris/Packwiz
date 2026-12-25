@@ -3113,10 +3113,6 @@ file = "mods/DiagonalWalls-v21.1.2-1.21.1-NeoForge.jar"
 hash = "9ea9e986a09f72c5a40b0ec571c64b802e16f0b4d15b0be452c1d71ceddd1726"
 
 [[files]]
-file = "mods/DistantHorizons-3.4.1-1.21.1.jar"
-hash = "8aa2776478dbd6b1a7c549efb09f2ced757dc22acdbc11a3893e7a402b2860d3"
-
-[[files]]
 file = "mods/DnT-ancient-city-overhaul-v2 [NeoForge].jar"
 hash = "890882ec1239fff1cd5cc5f1da1fe4be98a31e748d418220bee5f2b9f3d8fd91"
 
@@ -3599,6 +3595,11 @@ hash = "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde"
 [[files]]
 file = "mods/curious_armor_stands-8.0.1.jar"
 hash = "3697b57b86bcdec9d67c528a18c6742efe8b7089f22f651565b1b814a13e10bb"
+
+[[files]]
+file = "mods/distant-horizons.pw.toml"
+hash = "e7abcbd95372e966d4ca91f07718dc2522a8047d36996d50f19859e6e4a97ae6"
+metafile = true
 
 [[files]]
 file = "mods/drippyloadingscreen_neoforge_3.1.5_MC_1.21.1.jar"
