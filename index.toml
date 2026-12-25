@@ -6,7 +6,7 @@ hash = "552a0913bfff4fe148163432e4a95b57cc761aba589855a64ba3819db587ae20"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "61d2bcb1407719adbcdb56b271db1a939ef2d8baa9f21020f99f9e4073f45566"
+hash = "ce6bac653cff15de3dc8ae9ad02fa22c0e0ddd4da959f2e7eab4f04466e45412"
 
 [[files]]
 file = "config/EndRemastered-NeoForge/Eyes/black_eye.json"
