@@ -3822,6 +3822,10 @@ file = "mods/handycam-2.1.0-beta+1.21.1-neoforge.jar"
 hash = "ea99d1a4186e00f4aa1d787d122db961ad7e82ad6b817a16fd9f00bf5999e971"
 
 [[files]]
+file = "mods/hide_backpacks-1.0.4-neoforge-1.21.1.jar"
+hash = "b0b56834000331ad6eb6008bb2eb91d82cc85e3ec283a79b04361c1668ad2d99"
+
+[[files]]
 file = "mods/horsecombatcontrols-1.21.0-1.0.5.jar"
 hash = "4fbd3cf6907aabecacacae24ecebcf356cb2b5c232d6d828eeac2bb311036b65"
 
