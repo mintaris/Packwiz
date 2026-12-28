@@ -4314,6 +4314,10 @@ file = "mods/zetter-1.21.1-0.21.7.jar"
 hash = "dcd0ababc71a009f5e348736a5424e04f87a50348d17f712bec2e534715407fc"
 
 [[files]]
+file = "resourcepacks/Backpacked-RU-1.21.1.zip"
+hash = "91b2a7013dca5bd3e0a6026d1de80b28623af0a59249a9b4bf9a7deae29de1ae"
+
+[[files]]
 file = "resourcepacks/Better-Leaves-9.6.zip"
 hash = "cbeeccd774f910ed270dbe9651d789a8f785d055499f846e466d86f9cae91e90"
 
