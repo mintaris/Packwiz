@@ -3610,6 +3610,10 @@ file = "mods/dummmmmmy-1.21-2.1.2-neoforge.jar"
 hash = "eaece070b290e8399d97dfd01f8e4c0d8da5772efe50d97c99343e35b116cb67"
 
 [[files]]
+file = "mods/dungeongate-1.0.1.jar"
+hash = "df8bbc8f63a6d6f98f415b713e435498122752a0a46c6e445787f3b5f1e24d71"
+
+[[files]]
 file = "mods/dungeons-and-taverns-v4.4.4 [NeoForge].jar"
 hash = "391008196a7c136dcaeb1d1f22a3161d5d81391b33b852856a77cf283d3b7b11"
 
@@ -3756,6 +3760,10 @@ hash = "efd2484970f83a5cdc20365fc5e0a1ac7b779b8734b108519a9dec3a5f3193b2"
 [[files]]
 file = "mods/farmerscontracts-1.0.4-neoforge-1.21.1.jar"
 hash = "f1c7d06b3a2b877453061cc95f51abcb2f04cd3eee9680ab262946b4204569c0"
+
+[[files]]
+file = "mods/favoriteitems-neoforge-4.0.0-1.21.1.jar"
+hash = "830061426ff7eac1639606e2ade5769d6c7028529ea152fd3fa3d197eca89be6"
 
 [[files]]
 file = "mods/ferritecore-7.0.3-neoforge.jar"
@@ -3916,6 +3924,10 @@ hash = "74bffa2668971fb22fca7a182ea2e66cc9927798f2c574795e0b8fbdb0cd3021"
 [[files]]
 file = "mods/lukis-grand-capitals-1.1.3.jar"
 hash = "58182dc8d306afd944e708e0480d939a9adc3fcdab75c0bebd122a32c63d3851"
+
+[[files]]
+file = "mods/mallardguard-1.57d.jar"
+hash = "b4af644b2bb9caa3b142672bbeace3fa8b095632e666337eedb2bc23b2bc1da2"
 
 [[files]]
 file = "mods/mapdistancefix-neoforge-1.1.2+mc1.21-1.21.11.jar"
@@ -4132,6 +4144,10 @@ hash = "8795061229e835998dfaefe0859d86494abaa992a4c6e5b9bc2fa4a47864a465"
 [[files]]
 file = "mods/simplyswords-neoforge-1.70.2-1.21.1.jar"
 hash = "5e75bd66ea489079d60c9c1ed98762550fbc0bee88cd7af399f17bbeb56608c3"
+
+[[files]]
+file = "mods/smallships-neoforge-1.21.1-2.0.2.jar"
+hash = "aed11c65cd44a62309f52528727f83d05f74cced5cd93951692972273c340796"
 
 [[files]]
 file = "mods/smoothscrolling-1.21.1-NeoForge-1.1.0.jar"
