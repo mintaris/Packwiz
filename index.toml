@@ -1905,6 +1905,10 @@ file = "config/obscuria/obscure_tooltips-client.toml"
 hash = "5d852c25ca18cff5899b626be210576f24ed7fa1dc7f79a8231f7e476079481a"
 
 [[files]]
+file = "config/openloader/resources/Backpacked-RU-1.21.1.zip"
+hash = "91b2a7013dca5bd3e0a6026d1de80b28623af0a59249a9b4bf9a7deae29de1ae"
+
+[[files]]
 file = "config/overflowingbars-client.toml"
 hash = "9037e801784c5d10420d23445e1086e8ac39480bce15eef4b73d9b519a373561"
 
@@ -3505,6 +3509,11 @@ file = "mods/bobby_reneoforged-5.2.4-0.4+mc1.21.jar"
 hash = "0e8738cf8355fe3b9211595c5427b0248a55edc13b83dcc9c5e689c3bd0752ee"
 
 [[files]]
+file = "mods/bookshelf-lib.pw.toml"
+hash = "68d6016fa3707c434b3aca5db041c7518c70feb53d0183faa2502cc6efd4c827"
+metafile = true
+
+[[files]]
 file = "mods/bookshelf-neoforge-1.21.1-21.1.81.jar"
 hash = "19e88d40da2b6a114c2b808f7fb469d96e66a5379df0a8a43fcb7834498b3e76"
 
@@ -4042,6 +4051,11 @@ file = "mods/obscure_tooltips-neoforge-1.21.1-4.2.5.jar"
 hash = "2109a6678cf89141dc88f3fed671631cc7401148f605c1cb796c2e780537e8b3"
 
 [[files]]
+file = "mods/open-loader.pw.toml"
+hash = "904c4adb3f8087a2c5381efd5d210183484934540372a5c839ab4790325e5cff"
+metafile = true
+
+[[files]]
 file = "mods/owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar"
 hash = "5fc306ad3d42e1dc26812f2df856e7c232376405caab6af4f5aaffe89cd2b256"
 
@@ -4084,6 +4098,11 @@ hash = "09e678b3737f9e3d7d8e4492f29cb102cc65907bb951b43ee4cff81b35913dc5"
 [[files]]
 file = "mods/prickle-neoforge-1.21.1-21.1.11.jar"
 hash = "ccf46c442ed3c7fe41ad056f0940560829ec4dd88360985dfacd78f4614eb167"
+
+[[files]]
+file = "mods/prickle.pw.toml"
+hash = "c99c5bac469e8d6ece5aae80f08635e3bbb8367f0c586b6288573c725faefe69"
+metafile = true
 
 [[files]]
 file = "mods/puffish_biome_dither-1.0.0-1.21-neoforge.jar"
@@ -4320,10 +4339,6 @@ hash = "b5c30321b46cfaa521645a04aff89d2804d8167a25bb23ad4b1ae8da73093a2f"
 [[files]]
 file = "mods/zetter-1.21.1-0.21.7.jar"
 hash = "dcd0ababc71a009f5e348736a5424e04f87a50348d17f712bec2e534715407fc"
-
-[[files]]
-file = "resourcepacks/Backpacked-RU-1.21.1.zip"
-hash = "91b2a7013dca5bd3e0a6026d1de80b28623af0a59249a9b4bf9a7deae29de1ae"
 
 [[files]]
 file = "resourcepacks/Better-Leaves-9.6.zip"
