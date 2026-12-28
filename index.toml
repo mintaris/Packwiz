@@ -3882,6 +3882,14 @@ file = "mods/lambdynamiclights-4.8.11+1.21.1.jar"
 hash = "913b0358b1031828f1e060ea0ee361232dc2a1c82464f488a0a920739ce7c763"
 
 [[files]]
+file = "mods/letsdo-beachparty-neoforge-2.1.7.jar"
+hash = "8832077488168f09c66cde1487f021e29fc9bf3460ed90e0501539e79e4b41b1"
+
+[[files]]
+file = "mods/letsdo-foundation-neoforge-1.1.5.jar"
+hash = "168b40daca9237e2db5e8d26ae1b5064b105787b15efc97fe3674b9eb8fee7e9"
+
+[[files]]
 file = "mods/lgccompat-1.0.8.jar"
 hash = "ea123069b0d3965b52085da7222f2b7ab0ae894e9506b392ac0bc5a3b8d1d80d"
 
