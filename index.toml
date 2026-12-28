@@ -1905,6 +1905,10 @@ file = "config/obscuria/obscure_tooltips-client.toml"
 hash = "5d852c25ca18cff5899b626be210576f24ed7fa1dc7f79a8231f7e476079481a"
 
 [[files]]
+file = "config/openloader/options.json"
+hash = "da0d379ea2f109f43da31187406731223240e5a2e9f9e63072b7165118fae694"
+
+[[files]]
 file = "config/openloader/resources/Backpacked-RU-1.21.1.zip"
 hash = "91b2a7013dca5bd3e0a6026d1de80b28623af0a59249a9b4bf9a7deae29de1ae"
 
