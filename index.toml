@@ -1913,6 +1913,10 @@ file = "config/openloader/resources/Backpacked-RU-1.21.1.zip"
 hash = "91b2a7013dca5bd3e0a6026d1de80b28623af0a59249a9b4bf9a7deae29de1ae"
 
 [[files]]
+file = "config/openloader/resources/MintRuPack.zip"
+hash = "c4b7333f341a940d9a679424d1061c38cf4d010eafc2119511f51a7244198366"
+
+[[files]]
 file = "config/overflowingbars-client.toml"
 hash = "9037e801784c5d10420d23445e1086e8ac39480bce15eef4b73d9b519a373561"
 
@@ -4407,10 +4411,6 @@ hash = "57ce4affbcfb14779bff672f7fab7a5f8739da707b206651f37aae4f6041ffe8"
 [[files]]
 file = "resourcepacks/MandalasGUI+Dakmode_1.21.8_v3.1.zip"
 hash = "b57faea29a041b660cd495c66007eff08145a2fe94d53d4b12085fdb8f3c3a00"
-
-[[files]]
-file = "resourcepacks/MintRuPack.zip"
-hash = "c4b7333f341a940d9a679424d1061c38cf4d010eafc2119511f51a7244198366"
 
 [[files]]
 file = "resourcepacks/Modded Swords x Punchy- 1.20.1 - 1.21.1 v1.5.2.zip"
