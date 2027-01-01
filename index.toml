@@ -1909,6 +1909,10 @@ file = "config/openloader/options.json"
 hash = "ecee8e65a251d6854e9dd6f91d690bcbf139553bb4de62e6f90f4c0b94ec9473"
 
 [[files]]
+file = "config/openloader/resources/MarketCoins.zip"
+hash = "903ef179266400105cf36d725153b8a657a68cdedcc578177996bc8ab1c56c83"
+
+[[files]]
 file = "config/openloader/resources/MintRuPack.zip"
 hash = "083146999fe65e19d0d4f189a5722bfeb6242a3404f37c96cc88d89ab2c9a652"
 
