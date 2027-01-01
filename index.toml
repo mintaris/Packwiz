@@ -1906,15 +1906,11 @@ hash = "5d852c25ca18cff5899b626be210576f24ed7fa1dc7f79a8231f7e476079481a"
 
 [[files]]
 file = "config/openloader/options.json"
-hash = "da0d379ea2f109f43da31187406731223240e5a2e9f9e63072b7165118fae694"
-
-[[files]]
-file = "config/openloader/resources/Backpacked-RU-1.21.1.zip"
-hash = "91b2a7013dca5bd3e0a6026d1de80b28623af0a59249a9b4bf9a7deae29de1ae"
+hash = "ecee8e65a251d6854e9dd6f91d690bcbf139553bb4de62e6f90f4c0b94ec9473"
 
 [[files]]
 file = "config/openloader/resources/MintRuPack.zip"
-hash = "c4b7333f341a940d9a679424d1061c38cf4d010eafc2119511f51a7244198366"
+hash = "083146999fe65e19d0d4f189a5722bfeb6242a3404f37c96cc88d89ab2c9a652"
 
 [[files]]
 file = "config/overflowingbars-client.toml"
