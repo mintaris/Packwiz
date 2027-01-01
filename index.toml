@@ -1905,6 +1905,10 @@ file = "config/obscuria/obscure_tooltips-client.toml"
 hash = "5d852c25ca18cff5899b626be210576f24ed7fa1dc7f79a8231f7e476079481a"
 
 [[files]]
+file = "config/oneenoughvalue-client.toml"
+hash = "ce463ff3d5614c2e22ec43925540d29b12a86cf5802278fab2a83a5c2966333b"
+
+[[files]]
 file = "config/openloader/options.json"
 hash = "ecee8e65a251d6854e9dd6f91d690bcbf139553bb4de62e6f90f4c0b94ec9473"
 
@@ -3279,6 +3283,10 @@ hash = "e6e59b6a226a9d2b44c9806f4cca1ea2697f33b6bb8df89362c62e2239685b2a"
 [[files]]
 file = "mods/Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.6.jar"
 hash = "457fe8cb11b46c786b1e171ad0e000552e80e1f72cc6d48990ad2e322823390b"
+
+[[files]]
+file = "mods/OneEnoughValue-1.21.1-neoforge-1.1.1.jar"
+hash = "4b7ba6e0b95bda58aeacd83884c18d5b69265336e94f350b3cab01a8b8b8a9ca"
 
 [[files]]
 file = "mods/OverflowingBars-v21.1.1-1.21.1-NeoForge.jar"
