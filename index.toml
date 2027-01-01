@@ -3037,6 +3037,10 @@ file = "kubejs/client_scripts/main.js"
 hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 
 [[files]]
+file = "kubejs/client_scripts/reset_tooltips.js"
+hash = "7fce9b3988dfae663740ec232c27ae4b0fa3b7aa2d7cd67825d6b211ce857641"
+
+[[files]]
 file = "kubejs/config/client.json"
 hash = "0aeb4cb329b896e33a0777a1683b0b813a6f2f0adc5bc2cf3e6d10e18e442fef"
 
